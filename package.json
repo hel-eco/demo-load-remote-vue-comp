@@ -10,6 +10,7 @@
   "dependencies": {
     "hel-micro": "4.5.1",
     "hel-tpl-remote-vue-comps": "1.1.0",
+    "hel-tpl-remote-vue2-rsbuild-comp": "1.0.0",
     "vue": "2.7.16"
   },
   "devDependencies": {

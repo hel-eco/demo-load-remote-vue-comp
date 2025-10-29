@@ -8,17 +8,18 @@
       >.
     </p>
     <RemoteComp name="在 codesandbox 中加载" />
+    <LazyLoadComp/>
   </div>
 </template>
 
 <script>
-// https://github.com/hel-eco/hel-tpl-remote-vue-comp
-import comps from "hel-tpl-remote-vue-comps";
+import comps from "hel-tpl-remote-vue2-rsbuild-comp";
 
 export default {
   name: "HelloWorld",
   components: {
     RemoteComp: comps.App,
+    LazyLoadComp: async () => await comps.LazyLoadComp(),
   },
   props: {
     msg: String,

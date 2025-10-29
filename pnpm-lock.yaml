@@ -10,10 +10,13 @@ importers:
     dependencies:
       hel-micro:
         specifier: 4.5.1
-        version: 4.5.1(hel-micro-core@4.13.1)
+        version: 4.5.1(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3)
       hel-tpl-remote-vue-comps:
         specifier: 1.1.0
-        version: 1.1.0(core-js@3.46.0)(hel-micro-core@4.13.1)(vue@2.7.16)
+        version: 1.1.0(core-js@3.46.0)(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3)(vue@2.7.16)
+      hel-tpl-remote-vue2-rsbuild-comp:
+        specifier: 1.0.0
+        version: 1.0.0(hel-lib-proxy@3.13.8(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3))(vue@2.7.16)
       vue:
         specifier: 2.7.16
         version: 2.7.16
@@ -41,7 +44,7 @@ importers:
         version: 7.20.0(eslint@6.8.0)
       hel-micro-core:
         specifier: ^4.13.1
-        version: 4.13.1
+        version: 4.13.1(hel-types@3.8.3)
 
 packages:
 
@@ -2600,6 +2603,9 @@ packages:
     resolution: {integrity: sha512-F/1DnUGPopORZi0ni+CvrCgHQ5FyEAHRLSApuYWMmrbSwoN2Mn/7k+Gl38gJnR7yyDZk6WLXwiGod1JOWNDKGw==}
     hasBin: true
 
+  hel-iso@4.4.0:
+    resolution: {integrity: sha512-2P5Y2+dis6cdU4/0psDt4LkFptimX7ug4ECu3HzaqXq++2FONDuy3uwEenCBuLZHjjsO0h8navum2l0ggZH14w==}
+
   hel-lib-proxy@3.13.8:
     resolution: {integrity: sha512-0UR3ByZRwZtjzh0lxHf2NdM2vgq306/Ny5lS2rjc9t9KjcFkIplJdm56SCahfkMOlOQjEgeDl53Nl9pMHhT+BQ==}
     peerDependencies:
@@ -2610,7 +2616,6 @@ packages:
     resolution: {integrity: sha512-Ro3NG5ZcavLynK6flP3D6u+/O/jgXEBlsLe3iVu4zR7jmE+JCGSbpoXChv2vFqXV+Ut84hXitWSHx805m9xzNg==}
     peerDependencies:
       hel-types: ^4.3.10
-    bundledDependencies: []
 
   hel-micro@3.14.0:
     resolution: {integrity: sha512-WsoDhBY4bazCqtbK3YabnRmlpqarh5S+eD4hRVM2MxbPINe1BAQXH7le/Pa9Zc0sHOS8hw1uvMyiVyKUAMmpdA==}
@@ -2631,6 +2636,15 @@ packages:
     peerDependencies:
       core-js: ^3.6.5
       vue: ^2.6.11
+
+  hel-tpl-remote-vue2-rsbuild-comp@1.0.0:
+    resolution: {integrity: sha512-wF+crnwRJKXtUlcaVnCvo1XP9YNYmknSItqFaVLqBqj6HoDX/teePc40nuRyO78ys7YguOgum7uQ3Ex0ApX4wQ==}
+    peerDependencies:
+      hel-lib-proxy: ^4.7.0
+      vue: 2.7.16
+
+  hel-types@3.8.3:
+    resolution: {integrity: sha512-pZVZE5nMpRcrDVSRE9v9tP0NGh6Cq2J8y5CVfrwNdLHX+SPFcsDVVU6dzFiEi6mgSfrgctueXN9KzwvCcwvVvA==}
 
   hex-color-regex@1.1.0:
     resolution: {integrity: sha512-l9sfDFsuqtOqKDsQdqrMRk0U85RZc0RtOR9yPI7mRVOa4FsR/BVnZ0shmQRM96Ji99kYZP/7hn1cedc1+ApsTQ==}
@@ -8333,29 +8347,44 @@ snapshots:
 
   he@1.2.0: {}
 
-  hel-lib-proxy@3.13.8(hel-micro-core@4.13.1):
+  hel-iso@4.4.0: {}
+
+  hel-lib-proxy@3.13.8(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3):
     dependencies:
-      hel-micro-core: 4.13.1
+      hel-micro-core: 4.13.1(hel-types@3.8.3)
+      hel-types: 3.8.3
 
-  hel-micro-core@4.13.1: {}
-
-  hel-micro@3.14.0(hel-micro-core@4.13.1):
+  hel-micro-core@4.13.1(hel-types@3.8.3):
     dependencies:
-      hel-micro-core: 4.13.1
+      hel-types: 3.8.3
 
-  hel-micro@4.5.1(hel-micro-core@4.13.1):
+  hel-micro@3.14.0(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3):
     dependencies:
-      hel-micro-core: 4.13.1
+      hel-micro-core: 4.13.1(hel-types@3.8.3)
+      hel-types: 3.8.3
 
-  hel-tpl-remote-vue-comps@1.1.0(core-js@3.46.0)(hel-micro-core@4.13.1)(vue@2.7.16):
+  hel-micro@4.5.1(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3):
+    dependencies:
+      hel-micro-core: 4.13.1(hel-types@3.8.3)
+      hel-types: 3.8.3
+
+  hel-tpl-remote-vue-comps@1.1.0(core-js@3.46.0)(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3)(vue@2.7.16):
     dependencies:
       core-js: 3.46.0
-      hel-lib-proxy: 3.13.8(hel-micro-core@4.13.1)
-      hel-micro: 3.14.0(hel-micro-core@4.13.1)
+      hel-lib-proxy: 3.13.8(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3)
+      hel-micro: 3.14.0(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3)
       vue: 2.7.16
     transitivePeerDependencies:
       - hel-micro-core
       - hel-types
+
+  hel-tpl-remote-vue2-rsbuild-comp@1.0.0(hel-lib-proxy@3.13.8(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3))(vue@2.7.16):
+    dependencies:
+      hel-iso: 4.4.0
+      hel-lib-proxy: 3.13.8(hel-micro-core@4.13.1(hel-types@3.8.3))(hel-types@3.8.3)
+      vue: 2.7.16
+
+  hel-types@3.8.3: {}
 
   hex-color-regex@1.1.0: {}
 
